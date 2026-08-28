@@ -1,3 +1,8 @@
+> 📚 **Proyecto de formación** — pre-entrega del trabajo final de TalentoTech (Node.js). No está en desarrollo activo.
+> Mis proyectos en producción están en mi [portfolio](https://jorge-gaston-murua.gtresia.com/).
+
+---
+
 # 🛒 Back-End-Node-JS
 
 Sistema de gestión de productos desde la terminal usando la API de FakeStore para la PRE-ENTREGA del trabajo final de TalentoTech.
